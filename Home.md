@@ -6,7 +6,7 @@ Objetivos: Facilitar a geração padronizada de artefatos de teste baseados em n
 
 🧩 [Regras de Negócio](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/Regra-de-Neg%C3%B3cio) para conhecer as condições, restrições e comportamentos que determinam o funcionamento do sistema.
 
-🧩 User Stories com uma descrição das funcionalidades do sistema escrita do ponto de vista do usuário final — testadores, instrutores e estudantes de QA.
+🧩 [User Stories]() com uma descrição das funcionalidades do sistema, escrita do ponto de vista do usuário final.
 
 🧩 Plano de Testes com a estratégia, o escopo e os objetivos das atividades de teste da aplicação SmartTest Maker, contemplando testes unitários, de API e E2E.
 
