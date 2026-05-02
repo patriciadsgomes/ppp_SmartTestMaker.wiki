@@ -16,5 +16,5 @@ US-011 | Estudante | usar o botão "Preencher Exemplo" | demonstrar o uso da fer
 US-012 | Estudante | ver meu nome e e-mail no cabeçalho | confirmar que estou logado com a conta correta
 US-013 | Estudante | fazer logout | encerrar minha sessão com segurança
 US-014 | Estudante | paginar a lista de artefatos na sidebar | navegar com facilidade quando há muitos itens
-US-015 | Estudante | visualizar o caso de teste traduzido automaticamente para inglês (EN) e espanhol (ES)
-US-016 | Estudante | alternar entre as abas PT, EN e ES na visualização do caso de teste
+US-015 | Estudante | visualizar o caso de teste traduzido automaticamente para inglês (EN) e espanhol (ES) | compartilhar documentação com times internacionais ou projetos multilíngues
+US-016 | Estudante | alternar entre as abas PT, EN e ES na visualização do caso de teste | comparar as versões no idioma desejado sem precisar sair da tela
