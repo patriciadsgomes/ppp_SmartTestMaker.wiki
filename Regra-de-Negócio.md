@@ -1,4 +1,4 @@
-Regras de Negócio — SmartTest Maker
+**Regras de Negócio — SmartTest Maker**
 
 1. Usuários e Autenticação
 Existe um único tipo de usuário autenticado no sistema. O registro é feito com nome, e-mail e senha. O login é realizado via e-mail e senha. A autenticação é feita via JWT com expiração de 8 horas. O token JWT deve ser enviado no header [Authorization: Bearer <token>](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) para acessar rotas protegidas. Todas as rotas — exceto [/auth/login](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) e [/auth/register](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) — exigem token válido.
