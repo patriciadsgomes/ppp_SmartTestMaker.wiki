@@ -4,7 +4,7 @@ SmartTest Maker é uma aplicação web desenvolvida para auxiliar profissionais 
 
 Objetivos: Facilitar a geração padronizada de artefatos de teste baseados em normas internacionais. Permitir que testadores e instrutores organizem seus documentos por projetos. Garantir acesso seguro com autenticação e autorização via JWT.
 
-🧩 [Regras de Negócio](https://github.com/patgom343-training/ppp_local_business_api/wiki/Regras-de-Neg%C3%B3cio) para conhecer as condições, restrições e comportamentos que determinam o funcionamento do sistema.
+🧩 [Regras de Negócio](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/Regra-de-Neg%C3%B3cio) para conhecer as condições, restrições e comportamentos que determinam o funcionamento do sistema.
 
 🧩 User Stories com uma descrição das funcionalidades do sistema escrita do ponto de vista do usuário final — testadores, instrutores e estudantes de QA.
 
