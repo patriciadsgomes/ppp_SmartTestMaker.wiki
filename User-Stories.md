@@ -1,3 +1,5 @@
+Usuário: Estudante
+
 ID | Como... | Quero... | Para...
 -- | -- | -- | --
 US-001 | Estudante | me cadastrar com nome, e-mail e senha | acessar o sistema com segurança
