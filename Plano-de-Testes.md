@@ -26,31 +26,31 @@ US-15 | Fazer logout com encerramento de sessão | 1h
 
 US-01/US-02: Autenticação
 
-ID	Condição	Resultado Esperado	Camada
-C01	Registro com dados válidos	Usuário cadastrado e token retornado	API
-C02	Registro com e-mail já existente	Erro 409 deve ser retornado	API
-C03	Registro sem campos obrigatórios	Erro 400 deve ser retornado	API
-C04	Login com credenciais válidas	Token JWT retornado	API
-C05	Login com senha incorreta	Erro 401 deve ser retornado	API
-C06	Acesso a rota protegida sem token	Erro 401 deve ser retornado	API
+ID | Condição |	Resultado Esperado | Camada
+C01 | Registro com dados válidos | Usuário cadastrado e token retornado | API
+C02 | Registro com e-mail já existente | Erro 409 deve ser retornado | API
+C03 | Registro sem campos obrigatórios | Erro 400 deve ser retornado | API
+C04 | Login com credenciais válidas | Token JWT retornado | API
+C05 | Login com senha incorreta	Erro 401 deve ser retornado |API
+C06 | Acesso a rota protegida sem token	Erro 401 deve ser retornado | API
 
 **US-06: Geração de Caso de Teste**
 
-ID	Condição	Resultado Esperado	Camada
-C07	Gerar caso de teste com todos os campos	Caso gerado e salvo com sucesso	API
-C08	Gerar caso de teste sem título	Erro 400 deve ser retornado	API
-C09	Gerar caso de teste sem passos	Erro 400 deve ser retornado	API
-C10	Gerar caso de teste autenticado via UI	Caso exibido na sidebar	E2E
-C11	Gerar e visualizar tradução EN e ES	Abas EN e ES exibidas corretamente	E2E
+ID | Condição | Resultado Esperado | Camada
+C07 | Gerar caso de teste com todos os campos | Caso gerado e salvo com sucesso | API
+C08 | Gerar caso de teste sem título | Erro 400 deve ser retornado | API
+C09 | Gerar caso de teste sem passos | Erro 400 deve ser retornado | API
+C10 | Gerar caso de teste autenticado via UI | Caso exibido na sidebar | E2E
+C11 | Gerar e visualizar tradução EN e ES | Abas EN e ES exibidas corretamente | E2E
 
 **US-03/US-04: Projetos**
 
-ID	Condição	Resultado Esperado	Camada
-C12	Criar projeto com nome válido	Projeto criado com sucesso	API
-C13	Criar projeto com nome duplicado	Erro 409 deve ser retornado	API
-C14	Renomear projeto existente	Nome atualizado em todos os artefatos	API
-C15	Remover projeto existente	Projeto removido com sucesso	API
-C16	Editar projeto inexistente	Erro 404 deve ser retornado	API
+ID | Condição | Resultado Esperado | Camada
+C12 | Criar projeto com nome válido | Projeto criado com sucesso | API
+C13 | Criar projeto com nome duplicado | Erro 409 deve ser retornado | API
+C14 | Renomear projeto existente | Nome atualizado em todos os artefatos | API
+C15 | Remover projeto existente | Projeto removido com sucesso | API
+C16 | Editar projeto inexistente | Erro 404 deve ser retornado | API
 
 **US-10: Relatório de Sessão**
 
