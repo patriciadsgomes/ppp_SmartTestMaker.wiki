@@ -121,5 +121,6 @@ Os dados estarão mapeados no diretório [fixtures](vscode-file://vscode-app/App
 
 ID | Defeito | Camada
 -- | -- | --
-— | Nenhum defeito conhecido no momento | —
+BUG001 | Acesso indevido a relatórios de outros usuários após login | E2E
+
 
