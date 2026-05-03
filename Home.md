@@ -8,6 +8,6 @@ Objetivos: Facilitar a geração padronizada de artefatos de teste baseados em n
 
 🧩 [User Stories](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/User-Stories) com uma descrição das funcionalidades do sistema, escrita do ponto de vista do usuário final.
 
-🧩 [Plano de Testes]() com a estratégia, o escopo e os objetivos das atividades de teste da aplicação SmartTest Maker, contemplando testes unitários, de API e E2E. 
+🧩 [Plano de Testes](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/Plano-de-Testes) com a estratégia, o escopo e os objetivos das atividades de teste da aplicação SmartTest Maker, contemplando testes unitários, de API e E2E. 
 
 🧩 Test Charter usado nos testes exploratórios para descrever o objetivo, escopo e foco de uma sessão de teste sobre as funcionalidades do SmartTest Maker.
