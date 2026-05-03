@@ -10,4 +10,4 @@ Objetivos: Facilitar a geração padronizada de artefatos de teste baseados em n
 
 🧩 [Plano de Testes](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/Plano-de-Testes) com a estratégia, o escopo e os objetivos das atividades de teste da aplicação SmartTest Maker, contemplando testes unitários, de API e E2E. 
 
-🧩 Test Charter usado nos testes exploratórios para descrever o objetivo, escopo e foco de uma sessão de teste sobre as funcionalidades do SmartTest Maker.
+🧩 [Test Charter](https://github.com/patriciadsgomes/ppp_SmartTestMaker/wiki/Test-Charter) usado nos testes exploratórios para descrever o objetivo, escopo e foco de uma sessão de teste sobre as funcionalidades do SmartTest Maker.
