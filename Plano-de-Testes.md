@@ -114,9 +114,11 @@ E2E-02 | Gerar caso de teste via formulário | Caso exibido na sidebar | E2E
 E2E-03 | Navegar entre abas PT, EN, ES | Conteúdo traduzido exibido | E2E
 E2E-04 | Clicar em Sair | Redirecionado para /login | E2E
 
+
 **Mapeamento dos Dados de Teste**
 
 Os dados estarão mapeados no diretório [fixtures](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) da automatização de testes.
+
 
 **Defeitos Conhecidos**
 
