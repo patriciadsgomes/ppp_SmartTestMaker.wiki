@@ -77,6 +77,7 @@ C22 | Exportar condições em CSV | Arquivo gerado corretamente | E2E
 
 
 **Missões de Teste Exploratório**
+
 Explorar o fluxo completo de um testador: registro, login, criação de projeto, geração de caso de teste com todos os campos, visualização das traduções EN e ES, exportação em PDF e logout.
 Tentar gerar artefatos com campos válidos, inválidos e ausentes. Verificar mensagens de erro, status HTTP e consistência dos dados após cada operação.
 Explorar o comportamento da sidebar: gerar mais de 10 artefatos, navegar entre páginas, filtrar por projeto e verificar que a paginação funciona corretamente.
@@ -117,5 +118,8 @@ E2E-04 | Clicar em Sair | Redirecionado para /login | E2E
 Os dados estarão mapeados no diretório [fixtures](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) da automatização de testes.
 
 **Defeitos Conhecidos**
-ID	Defeito	Camada
-—	Nenhum defeito conhecido no momento	—
+
+ID | Defeito | Camada
+-- | -- | --
+— | Nenhum defeito conhecido no momento | —
+
