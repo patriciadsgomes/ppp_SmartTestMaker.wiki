@@ -13,7 +13,8 @@ Objetivo: Descobrir se os verbos utilizados estão corretos e se cada endpoint r
 Tamanho da Sessão
 60 minutos
 
-Notas
+**Notas**
+
 (I) Consegui registrar um usuário utilizando HTTP POST em [/auth/register](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html). Os demais verbos HTTP foram testados e não apresentaram funcionalidade para essa operação, confirmando que o endpoint responde exclusivamente ao verbo POST.
 
 (I) Consegui realizar login utilizando HTTP POST em [/auth/login](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html). Os demais verbos HTTP foram testados e não apresentaram funcionalidade para essa operação, confirmando que o endpoint responde exclusivamente ao verbo POST.
@@ -46,11 +47,16 @@ Notas
 
 (*) Podem ser (I)nformações ou (R)iscos.
 
-Defeitos
+**Defeitos**
+
 (Nenhum defeito identificado durante esta sessão)
 
-Perguntas
+**Perguntas**
+
 O sistema deveria implementar refresh token para evitar que o usuário seja desconectado após 8 horas em sessões longas?
+
 É necessário implementar controle de papéis (roles) para separar permissões entre instrutores e alunos?
+
 A API deveria retornar erro 404 explícito ao tentar excluir um artefato inexistente, em vez de retornar [{ ok: true }](vscode-file://vscode-app/Applications/Visual%20Studio%20Code.app/Contents/Resources/app/out/vs/code/electron-browser/workbench/workbench.html) silenciosamente?
+
 Deveríamos limitar o número de projetos por usuário para evitar acúmulo excessivo de dados?
